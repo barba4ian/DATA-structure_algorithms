@@ -112,6 +112,7 @@
 | ------- | ------- |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0083-remove-duplicates-from-sorted-list/) | Easy |
 | [0138-copy-list-with-random-pointer](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0138-copy-list-with-random-pointer/) | Medium |
+| [0147-insertion-sort-list](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0147-insertion-sort-list/) | Medium |
 | [0206-reverse-linked-list](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0206-reverse-linked-list/) | Easy |
 | [0328-odd-even-linked-list](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0328-odd-even-linked-list/) | Medium |
 ## Recursion
@@ -135,6 +136,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0056-merge-intervals](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0056-merge-intervals/) | Medium |
+| [0147-insertion-sort-list](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0147-insertion-sort-list/) | Medium |
 | [0215-kth-largest-element-in-an-array](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0912-sort-an-array](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0912-sort-an-array/) | Medium |
 | [1200-minimum-absolute-difference](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1200-minimum-absolute-difference/) | Easy |
