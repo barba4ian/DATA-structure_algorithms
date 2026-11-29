@@ -185,4 +185,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0912-sort-an-array](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0912-sort-an-array/) | Medium |
+## Union-Find
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2076-process-restricted-friend-requests](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/2076-process-restricted-friend-requests/) | Hard |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2076-process-restricted-friend-requests](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/2076-process-restricted-friend-requests/) | Hard |
 <!---LeetCode Topics End-->
