@@ -13,6 +13,7 @@
 | [0150-evaluate-reverse-polish-notation](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0215-kth-largest-element-in-an-array](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0373-find-k-pairs-with-smallest-sums/) | Medium |
+| [0493-reverse-pairs](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0493-reverse-pairs/) | Hard |
 | [0636-exclusive-time-of-functions](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0636-exclusive-time-of-functions/) | Medium |
 | [0704-binary-search](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0704-binary-search/) | Easy |
 | [0739-daily-temperatures](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0739-daily-temperatures/) | Medium |
@@ -153,6 +154,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
+| [0493-reverse-pairs](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0493-reverse-pairs/) | Hard |
 | [0633-sum-of-square-numbers](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0633-sum-of-square-numbers/) | Medium |
 | [0704-binary-search](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0704-binary-search/) | Easy |
 | [0852-peak-index-in-a-mountain-array](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
@@ -169,6 +171,7 @@
 | ------- | ------- |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
 | [0215-kth-largest-element-in-an-array](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
+| [0493-reverse-pairs](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0493-reverse-pairs/) | Hard |
 | [0912-sort-an-array](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0912-sort-an-array/) | Medium |
 | [0932-beautiful-array](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0932-beautiful-array/) | Medium |
 ## Quickselect
@@ -178,6 +181,7 @@
 ## Merge Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0493-reverse-pairs](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0493-reverse-pairs/) | Hard |
 | [0912-sort-an-array](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0912-sort-an-array/) | Medium |
 ## Bucket Sort
 | Problem Name | Difficulty |
@@ -207,4 +211,20 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
+## Binary Indexed Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0493-reverse-pairs](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0493-reverse-pairs/) | Hard |
+## Segment Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0493-reverse-pairs](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0493-reverse-pairs/) | Hard |
+## Ordered Set
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0493-reverse-pairs](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0493-reverse-pairs/) | Hard |
+## Treap
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0493-reverse-pairs](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0493-reverse-pairs/) | Hard |
 <!---LeetCode Topics End-->
