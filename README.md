@@ -13,6 +13,7 @@
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
 | [0150-evaluate-reverse-polish-notation](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0215-kth-largest-element-in-an-array](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
+| [0219-contains-duplicate-ii](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0373-find-k-pairs-with-smallest-sums/) | Medium |
 | [0493-reverse-pairs](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0493-reverse-pairs/) | Hard |
 | [0636-exclusive-time-of-functions](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0636-exclusive-time-of-functions/) | Medium |
@@ -134,6 +135,7 @@
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
 | [0138-copy-list-with-random-pointer](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0138-copy-list-with-random-pointer/) | Medium |
 | [0141-linked-list-cycle](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0141-linked-list-cycle/) | Easy |
+| [0219-contains-duplicate-ii](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [1590-make-sum-divisible-by-p](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1590-make-sum-divisible-by-p/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
@@ -239,4 +241,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0141-linked-list-cycle](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0141-linked-list-cycle/) | Easy |
+## Sliding Window
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0219-contains-duplicate-ii](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0219-contains-duplicate-ii/) | Easy |
 <!---LeetCode Topics End-->
