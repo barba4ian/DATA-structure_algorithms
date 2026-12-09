@@ -94,6 +94,7 @@
 | [0686-repeated-string-match](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0686-repeated-string-match/) | Medium |
 | [0796-rotate-string](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0796-rotate-string/) | Easy |
 | [0831-masking-personal-information](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0831-masking-personal-information/) | Medium |
+| [1358-number-of-substrings-containing-all-three-characters](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -136,6 +137,7 @@
 | [0138-copy-list-with-random-pointer](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0138-copy-list-with-random-pointer/) | Medium |
 | [0141-linked-list-cycle](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0141-linked-list-cycle/) | Easy |
 | [0219-contains-duplicate-ii](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0219-contains-duplicate-ii/) | Easy |
+| [1358-number-of-substrings-containing-all-three-characters](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
 | [1590-make-sum-divisible-by-p](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1590-make-sum-divisible-by-p/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
@@ -245,4 +247,5 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0219-contains-duplicate-ii](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0219-contains-duplicate-ii/) | Easy |
+| [1358-number-of-substrings-containing-all-three-characters](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
 <!---LeetCode Topics End-->
