@@ -87,6 +87,7 @@
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0214-shortest-palindrome](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0214-shortest-palindrome/) | Hard |
 | [0424-longest-repeating-character-replacement](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0459-repeated-substring-pattern](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0459-repeated-substring-pattern/) | Easy |
 | [0481-magical-string](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0481-magical-string/) | Medium |
@@ -99,17 +100,20 @@
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0214-shortest-palindrome](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0214-shortest-palindrome/) | Hard |
 | [0459-repeated-substring-pattern](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0459-repeated-substring-pattern/) | Easy |
 | [0686-repeated-string-match](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0686-repeated-string-match/) | Medium |
 | [0796-rotate-string](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0796-rotate-string/) | Easy |
 ## Z Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0214-shortest-palindrome](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0214-shortest-palindrome/) | Hard |
 | [0459-repeated-substring-pattern](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0459-repeated-substring-pattern/) | Easy |
 | [0686-repeated-string-match](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0686-repeated-string-match/) | Medium |
 ## Knuth–Morris–Pratt Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0214-shortest-palindrome](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0214-shortest-palindrome/) | Hard |
 | [0459-repeated-substring-pattern](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0459-repeated-substring-pattern/) | Easy |
 | [0686-repeated-string-match](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0686-repeated-string-match/) | Medium |
 ## Boyer–Moore String-Search Algorithm
@@ -251,4 +255,16 @@
 | [0219-contains-duplicate-ii](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0424-longest-repeating-character-replacement](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
+## Rolling Hash
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0214-shortest-palindrome](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0214-shortest-palindrome/) | Hard |
+## Hash Function
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0214-shortest-palindrome](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0214-shortest-palindrome/) | Hard |
+## Manacher
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0214-shortest-palindrome](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0214-shortest-palindrome/) | Hard |
 <!---LeetCode Topics End-->
