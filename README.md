@@ -48,6 +48,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1441-build-an-array-with-stack-operations](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
+| [1545-find-kth-bit-in-nth-binary-string](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1545-find-kth-bit-in-nth-binary-string/) | Medium |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
 | [2073-time-needed-to-buy-tickets](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 ## Math
@@ -98,6 +99,7 @@
 | [0831-masking-personal-information](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0831-masking-personal-information/) | Medium |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
 | [1392-longest-happy-prefix](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1392-longest-happy-prefix/) | Hard |
+| [1545-find-kth-bit-in-nth-binary-string](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1545-find-kth-bit-in-nth-binary-string/) | Medium |
 | [2223-sum-of-scores-of-built-strings](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/2223-sum-of-scores-of-built-strings/) | Hard |
 ## String Matching
 | Problem Name | Difficulty |
@@ -143,6 +145,7 @@
 | ------- | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0206-reverse-linked-list](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0206-reverse-linked-list/) | Easy |
+| [1545-find-kth-bit-in-nth-binary-string](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1545-find-kth-bit-in-nth-binary-string/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
