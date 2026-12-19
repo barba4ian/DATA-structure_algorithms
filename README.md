@@ -102,6 +102,7 @@
 | [0831-masking-personal-information](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0831-masking-personal-information/) | Medium |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
 | [1392-longest-happy-prefix](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1392-longest-happy-prefix/) | Hard |
+| [1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n/) | Medium |
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1545-find-kth-bit-in-nth-binary-string/) | Medium |
 | [2223-sum-of-scores-of-built-strings](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/2223-sum-of-scores-of-built-strings/) | Hard |
 ## String Matching
@@ -298,4 +299,5 @@
 | ------- | ------- |
 | [0077-combinations](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0077-combinations/) | Medium |
 | [0093-restore-ip-addresses](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0093-restore-ip-addresses/) | Medium |
+| [1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n/) | Medium |
 <!---LeetCode Topics End-->
