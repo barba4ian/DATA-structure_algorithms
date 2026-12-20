@@ -23,6 +23,7 @@
 | [0852-peak-index-in-a-mountain-array](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
 | [0912-sort-an-array](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0912-sort-an-array/) | Medium |
 | [0932-beautiful-array](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0932-beautiful-array/) | Medium |
+| [0952-largest-component-size-by-common-factor](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0952-largest-component-size-by-common-factor/) | Hard |
 | [1046-last-stone-weight](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1046-last-stone-weight/) | Easy |
 | [1200-minimum-absolute-difference](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1200-minimum-absolute-difference/) | Easy |
 | [1354-construct-target-array-with-multiple-sums](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1354-construct-target-array-with-multiple-sums/) | Hard |
@@ -59,6 +60,7 @@
 | [0150-evaluate-reverse-polish-notation](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0633-sum-of-square-numbers](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0633-sum-of-square-numbers/) | Medium |
 | [0932-beautiful-array](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0932-beautiful-array/) | Medium |
+| [0952-largest-component-size-by-common-factor](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0952-largest-component-size-by-common-factor/) | Hard |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -163,6 +165,7 @@
 | [0141-linked-list-cycle](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0141-linked-list-cycle/) | Easy |
 | [0219-contains-duplicate-ii](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0424-longest-repeating-character-replacement](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0424-longest-repeating-character-replacement/) | Medium |
+| [0952-largest-component-size-by-common-factor](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0952-largest-component-size-by-common-factor/) | Hard |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
 | [1590-make-sum-divisible-by-p](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1590-make-sum-divisible-by-p/) | Medium |
 ## Prefix Sum
@@ -238,6 +241,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0128-longest-consecutive-sequence/) | Medium |
+| [0952-largest-component-size-by-common-factor](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0952-largest-component-size-by-common-factor/) | Hard |
 | [2076-process-restricted-friend-requests](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/2076-process-restricted-friend-requests/) | Hard |
 ## Graph Theory
 | Problem Name | Difficulty |
@@ -303,4 +307,12 @@
 | [0077-combinations](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0077-combinations/) | Medium |
 | [0093-restore-ip-addresses](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0093-restore-ip-addresses/) | Medium |
 | [1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n/) | Medium |
+## Number Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0952-largest-component-size-by-common-factor](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0952-largest-component-size-by-common-factor/) | Hard |
+## Prime Factorization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0952-largest-component-size-by-common-factor](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0952-largest-component-size-by-common-factor/) | Hard |
 <!---LeetCode Topics End-->
