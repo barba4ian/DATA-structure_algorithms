@@ -246,6 +246,7 @@
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1557-minimum-number-of-vertices-to-reach-all-nodes/) | Medium |
 | [2076-process-restricted-friend-requests](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/2076-process-restricted-friend-requests/) | Hard |
 ## Tree
 | Problem Name | Difficulty |
@@ -315,4 +316,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0952-largest-component-size-by-common-factor](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0952-largest-component-size-by-common-factor/) | Hard |
+## Directed Acyclic Graph
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1557-minimum-number-of-vertices-to-reach-all-nodes/) | Medium |
 <!---LeetCode Topics End-->
