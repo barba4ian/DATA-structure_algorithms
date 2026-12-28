@@ -247,6 +247,7 @@
 | [0952-largest-component-size-by-common-factor](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0952-largest-component-size-by-common-factor/) | Hard |
 | [1971-find-if-path-exists-in-graph](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 | [2076-process-restricted-friend-requests](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/2076-process-restricted-friend-requests/) | Hard |
+| [2492-minimum-score-of-a-path-between-two-cities](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -255,6 +256,7 @@
 | [1971-find-if-path-exists-in-graph](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 | [2065-maximum-path-quality-of-a-graph](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/2065-maximum-path-quality-of-a-graph/) | Hard |
 | [2076-process-restricted-friend-requests](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/2076-process-restricted-friend-requests/) | Hard |
+| [2492-minimum-score-of-a-path-between-two-cities](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
 | [2508-add-edges-to-make-degrees-of-all-nodes-even](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/2508-add-edges-to-make-degrees-of-all-nodes-even/) | Hard |
 ## Tree
 | Problem Name | Difficulty |
@@ -337,12 +339,14 @@
 | [0463-island-perimeter](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0463-island-perimeter/) | Easy |
 | [0797-all-paths-from-source-to-target](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
+| [2492-minimum-score-of-a-path-between-two-cities](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0463-island-perimeter](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0463-island-perimeter/) | Easy |
 | [0797-all-paths-from-source-to-target](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
+| [2492-minimum-score-of-a-path-between-two-cities](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
