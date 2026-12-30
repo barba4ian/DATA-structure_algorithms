@@ -34,6 +34,7 @@
 | [1664-ways-to-make-a-fair-array](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1664-ways-to-make-a-fair-array/) | Medium |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
 | [1732-find-the-highest-altitude](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1732-find-the-highest-altitude/) | Easy |
+| [1765-map-of-highest-peak](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1765-map-of-highest-peak/) | Medium |
 | [1887-reduction-operations-to-make-the-array-elements-equal](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1887-reduction-operations-to-make-the-array-elements-equal/) | Medium |
 | [2065-maximum-path-quality-of-a-graph](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/2065-maximum-path-quality-of-a-graph/) | Hard |
 | [2073-time-needed-to-buy-tickets](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
@@ -348,6 +349,7 @@
 | ------- | ------- |
 | [0463-island-perimeter](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0463-island-perimeter/) | Easy |
 | [0797-all-paths-from-source-to-target](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0797-all-paths-from-source-to-target/) | Medium |
+| [1765-map-of-highest-peak](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1765-map-of-highest-peak/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
 | [2685-count-the-number-of-complete-components](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/2685-count-the-number-of-complete-components/) | Medium |
@@ -355,4 +357,5 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0463-island-perimeter](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0463-island-perimeter/) | Easy |
+| [1765-map-of-highest-peak](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1765-map-of-highest-peak/) | Medium |
 <!---LeetCode Topics End-->
