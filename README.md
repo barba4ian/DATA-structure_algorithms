@@ -27,6 +27,7 @@
 | [0952-largest-component-size-by-common-factor](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0952-largest-component-size-by-common-factor/) | Hard |
 | [1046-last-stone-weight](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1046-last-stone-weight/) | Easy |
 | [1200-minimum-absolute-difference](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1200-minimum-absolute-difference/) | Easy |
+| [1311-get-watched-videos-by-your-friends](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1311-get-watched-videos-by-your-friends/) | Medium |
 | [1354-construct-target-array-with-multiple-sums](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1354-construct-target-array-with-multiple-sums/) | Hard |
 | [1441-build-an-array-with-stack-operations](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
@@ -169,6 +170,7 @@
 | [0219-contains-duplicate-ii](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0424-longest-repeating-character-replacement](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0952-largest-component-size-by-common-factor](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0952-largest-component-size-by-common-factor/) | Hard |
+| [1311-get-watched-videos-by-your-friends](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1311-get-watched-videos-by-your-friends/) | Medium |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
 | [1590-make-sum-divisible-by-p](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1590-make-sum-divisible-by-p/) | Medium |
 | [2508-add-edges-to-make-degrees-of-all-nodes-even](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/2508-add-edges-to-make-degrees-of-all-nodes-even/) | Hard |
@@ -187,6 +189,7 @@
 | [0215-kth-largest-element-in-an-array](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0912-sort-an-array](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0912-sort-an-array/) | Medium |
 | [1200-minimum-absolute-difference](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1200-minimum-absolute-difference/) | Easy |
+| [1311-get-watched-videos-by-your-friends](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1311-get-watched-videos-by-your-friends/) | Medium |
 | [1887-reduction-operations-to-make-the-array-elements-equal](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1887-reduction-operations-to-make-the-array-elements-equal/) | Medium |
 ## Quicksort
 | Problem Name | Difficulty |
@@ -254,6 +257,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0797-all-paths-from-source-to-target](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0797-all-paths-from-source-to-target/) | Medium |
+| [1311-get-watched-videos-by-your-friends](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1311-get-watched-videos-by-your-friends/) | Medium |
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1557-minimum-number-of-vertices-to-reach-all-nodes/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 | [2065-maximum-path-quality-of-a-graph](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/2065-maximum-path-quality-of-a-graph/) | Hard |
@@ -349,6 +353,7 @@
 | ------- | ------- |
 | [0463-island-perimeter](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0463-island-perimeter/) | Easy |
 | [0797-all-paths-from-source-to-target](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/0797-all-paths-from-source-to-target/) | Medium |
+| [1311-get-watched-videos-by-your-friends](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1311-get-watched-videos-by-your-friends/) | Medium |
 | [1765-map-of-highest-peak](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1765-map-of-highest-peak/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/barba4ian/DATA-structure_algorithms/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
